@@ -1,0 +1,17 @@
+appname                    = wb2api-panel
+version                    = 1.15.2
+display_name               = WorkBuddy2API 面板
+desc                       = 把 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关（yreidev 原版 ARM64 二进制 + 零依赖 Unix Socket 反代）。面板经飞牛网关访问，不占 HTTP 端口；API 同时监听 TCP 7863 供局域网客户端直连。
+platform                   = arm
+source                     = thirdparty
+os_min_version             = 1.1.8
+maintainer                 = 老汪不讲武德
+distributor                = yreidev
+distributor_url            = https://github.com/yreidev/workbuddy2api-panel
+desktop_uidir              = ui
+desktop_applaunchname      = wb2api-panel.Application
+checkport                  = false
+micro_app                  = true
+disable_authorization_path = true
+changelog                  = 🆕 首发 fnOS 原生 FPK，支持桌面网关与局域网 API
+checksum                   = c9ee6a4f761f16b91baad2739ef8f1dc
